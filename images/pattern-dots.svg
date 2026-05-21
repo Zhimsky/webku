@@ -1,0 +1,19 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Repeating dot pattern for background texture -->
+  <circle cx="10"  cy="10"  r="1" fill="#C9A84C" opacity="0.12"/>
+  <circle cx="40"  cy="10"  r="1" fill="#C9A84C" opacity="0.12"/>
+  <circle cx="70"  cy="10"  r="1" fill="#C9A84C" opacity="0.12"/>
+  <circle cx="100" cy="10"  r="1" fill="#C9A84C" opacity="0.12"/>
+  <circle cx="10"  cy="40"  r="1" fill="#C9A84C" opacity="0.12"/>
+  <circle cx="40"  cy="40"  r="1" fill="#C9A84C" opacity="0.12"/>
+  <circle cx="70"  cy="40"  r="1" fill="#C9A84C" opacity="0.12"/>
+  <circle cx="100" cy="40"  r="1" fill="#C9A84C" opacity="0.12"/>
+  <circle cx="10"  cy="70"  r="1" fill="#C9A84C" opacity="0.12"/>
+  <circle cx="40"  cy="70"  r="1" fill="#C9A84C" opacity="0.12"/>
+  <circle cx="70"  cy="70"  r="1" fill="#C9A84C" opacity="0.12"/>
+  <circle cx="100" cy="70"  r="1" fill="#C9A84C" opacity="0.12"/>
+  <circle cx="10"  cy="100" r="1" fill="#C9A84C" opacity="0.12"/>
+  <circle cx="40"  cy="100" r="1" fill="#C9A84C" opacity="0.12"/>
+  <circle cx="70"  cy="100" r="1" fill="#C9A84C" opacity="0.12"/>
+  <circle cx="100" cy="100" r="1" fill="#C9A84C" opacity="0.12"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg width="160" height="56" viewBox="0 0 160 56" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="badgeGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9A84C"/>
+      <stop offset="100%" stop-color="#E8C97A"/>
+    </linearGradient>
+  </defs>
+  <!-- Badge background -->
+  <rect width="160" height="56" rx="6" fill="rgba(201,168,76,0.08)" stroke="rgba(201,168,76,0.35)" stroke-width="1"/>
+  <!-- Star/diamond icon -->
+  <polygon points="18,28 22,20 26,28 22,36" fill="url(#badgeGold)" opacity="0.9"/>
+  <!-- Text -->
+  <text x="36" y="22" font-family="Georgia, serif" font-size="9" fill="#C9A84C" letter-spacing="1.5" font-weight="600">TERDAFTAR &amp; DIAWASI</text>
+  <text x="36" y="38" font-family="Georgia, serif" font-size="14" fill="#C9A84C" letter-spacing="1" font-weight="700">OJK</text>
+  <text x="60" y="38" font-family="Arial, sans-serif" font-size="9" fill="rgba(201,168,76,0.6)" letter-spacing="0">  No. KEP-125</text>
+</svg>

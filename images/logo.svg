@@ -1,0 +1,17 @@
+<svg width="240" height="60" viewBox="0 0 240 60" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#C9A84C"/>
+      <stop offset="100%" stop-color="#E8C97A"/>
+    </linearGradient>
+  </defs>
+  <!-- Icon mark -->
+  <rect x="0" y="8" width="44" height="44" rx="9" fill="url(#logoGold)"/>
+  <!-- Letter L stylized as a torch/lantern -->
+  <text x="11" y="40" font-family="Georgia, serif" font-size="28" font-weight="600" fill="#0B1F3A">L</text>
+  <!-- Flame accent above L -->
+  <ellipse cx="17" cy="12" rx="4" ry="6" fill="#0B1F3A" opacity="0.25"/>
+  <!-- Brand text -->
+  <text x="56" y="32" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="600" fill="#0B1F3A" letter-spacing="0.5">LenteraOne</text>
+  <text x="57" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="11" font-weight="400" fill="#C9A84C" letter-spacing="2">INSURANCE</text>
+</svg>
